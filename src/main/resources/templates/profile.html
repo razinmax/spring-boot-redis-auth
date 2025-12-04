@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Profile</title>
+</head>
+<body>
+<h2>Привет, <span th:text="${username}"></span>!</h2>
+<a th:href="@{/logout}">Выйти</a>
+</body>
+</html>
